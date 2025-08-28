@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Transcript Splitter</title>
+<meta name="description" content="Split long transcripts into smaller paragraphs without breaking sentences. Copy or share paragraphs easily.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Smart Transcript Splitter</div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="header-controls">
+      <label for="themeSelector">Choose Theme:</label>
+<select id="themeSelector">
+  <option value="default">Blue Theme</option>
+  <option value="green">Green Theme</option>
+  <option value="purple">Purple Theme</option>
+  <option value="orange">Orange Theme</option>
+</select>
+
+      <button class="mode-toggle">🌙</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Split Transcripts Easily & Cleanly</h1>
+    <p>Paste your text and divide it into paragraphs by character limit. Copy or share results instantly.</p>
+  </section>
+
+  <!-- Tool Container -->
+  <main class="container">
+    <h2>Transcript Splitter Tool</h2>
+
+    <div class="textarea-wrapper">
+      <textarea id="inputText" placeholder="Paste your transcript here..."></textarea>
+      <button class="resize-btn">⤢</button>
+    </div>
+
+    <div class="controls">
+      <input type="number" id="charLimit" placeholder="Character limit" min="50">
+      <button id="splitBtn">Split Transcript</button>
+    </div>
+    <small id="warningMsg" class="warning"></small>
+
+    <div class="results" id="results"></div>
+  </main>
+
+  <!-- Back to Top -->
+  <button id="backToTop">⬆ Top</button>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Smart Transcript Splitter | Designed with ❤️</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
